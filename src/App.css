@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body,
+html,
+.game {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  user-select: none;
+}
+
+.game {
+  position: relative;
+  outline: none;
+}
+
+.player {
+  position: absolute;
+  bottom: 2%;
+  width: 30px;
+  height: 30px;
+  background: radial-gradient(circle, #00f2fe, #4facfe);
+  border-radius: 50%;
+  box-shadow: 0 0 15px #00f2fe;
+  transition: left 0.1s;
+}
+
+.block {
+  position: absolute;
+  height: 4%;
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  border-radius: 4px;
+  box-shadow: 0 0 10px #ff512f;
+}
+
+.score {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.game-over {
+  position: absolute;
+  padding: 50px;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  background: rgba(255, 255, 255, 0.2);
+  /* Yengil oq shaffof fon */
+  backdrop-filter: blur(5px);
+  /* Tuman effekti */
+  -webkit-backdrop-filter: blur(5px);
+  /* Safari uchun */
+  border-radius: 10px;
+  /* Yana chiroyliroq bo'lishi uchun */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  /* Chegarasi */
+
+
+  h2 {
+    color: white;
+    margin-bottom: 20px;
+  }
+}
+
+.game-over div {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.game-over button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background: #4facfe;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #4facfe;
+}
+
+.game-over button:hover {
+  background: #00f2fe;
+}
